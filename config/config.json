@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "admin",
+    "password": "12345",
+    "database": "mi_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "port": 3306
+  },
+  "test": {
+    "username": "admin",
+    "password": "12345",
+    "database": "mi_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "port": 3306
+  },
+  "production": {
+    "username": "admin",
+    "password": "12345",
+    "database": "mi_db",
+    "host": "localhost",
+    "dialect": "mysql",
+    "port": 3306
+  }
+}
